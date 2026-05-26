@@ -1,7 +1,0 @@
-"0",""
-"0","# Genre di bawah rata-rata"
-"0","cat(""\nGenre di BAWAH rata-rata:\n"")"
-"1","
-Genre di BAWAH rata-rata:
-"
-"0","query_revenue |> filter(status == ""Di bawah rata-rata"") |> select(name, total_revenue, proporsi)"

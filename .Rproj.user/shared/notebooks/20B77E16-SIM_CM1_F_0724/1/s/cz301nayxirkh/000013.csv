@@ -1,0 +1,5 @@
+"0","# Genre di atas rata-rata"
+"0","cat(""Genre di ATAS rata-rata:\n"")"
+"1","Genre di ATAS rata-rata:
+"
+"0","query_revenue |> filter(status == ""Di atas rata-rata"") |> select(name, total_revenue, proporsi)"

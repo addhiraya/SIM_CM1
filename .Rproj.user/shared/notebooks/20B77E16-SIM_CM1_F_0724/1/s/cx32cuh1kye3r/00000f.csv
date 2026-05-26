@@ -1,0 +1,2 @@
+"0","# Load data dari file .RData yang telah disimpan sebelumnya"
+"0","load(""sakila_data.RData"")"
